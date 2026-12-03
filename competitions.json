@@ -1,8 +1,8 @@
 {
     "version": "1.0",
-    "generatedAt": "2026-12-03T15:00:02+00:00",
+    "generatedAt": "2026-12-03T16:00:02+00:00",
     "source": "ToeAndHeel Database",
-    "count": 31,
+    "count": 37,
     "competitions": [
         {
             "id": 8025,
@@ -35,6 +35,44 @@
                 "website": "https://www.toeandheel.com",
                 "registration": "https://www.toeandheel.com/enter_online/2026_westpark_jan.php",
                 "entryForm": "https://www.toeandheel.com/entry_forms/8025.pdf"
+            },
+            "eventType": "competition",
+            "isOnline": false,
+            "isFeatured": true,
+            "tier": 1,
+            "source": "ToeAndHeel Database"
+        },
+        {
+            "id": 8055,
+            "title": "Westpark January Highland Dancing Competition",
+            "description": null,
+            "venueName": "Boness Academy",
+            "startDate": "2026-01-31",
+            "endDate": null,
+            "startTime": null,
+            "endTime": null,
+            "location": {
+                "fullLocation": "Boness Academy, Boness",
+                "venue": "Boness Academy",
+                "address": "Gauze Road",
+                "city": "Boness",
+                "stateProvince": null,
+                "postalCode": "EH51 9AS",
+                "country": "United Kingdom",
+                "coordinates": {
+                    "latitude": 56.009892,
+                    "longitude": -3.59821
+                }
+            },
+            "organiser": {
+                "name": "Claire Hammel",
+                "email": "westparkmonthly@hotmail.co.uk",
+                "phone": null
+            },
+            "urls": {
+                "website": "https://www.toeandheel.com",
+                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_jan.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8055.pdf"
             },
             "eventType": "competition",
             "isOnline": false,
@@ -1137,6 +1175,196 @@
                 "website": "https://www.toeandheel.com",
                 "registration": "https://www.toeandheel.com/enter_online/2026_monikie_dec.php",
                 "entryForm": "https://www.toeandheel.com/entry_forms/8038.pdf"
+            },
+            "eventType": "competition",
+            "isOnline": false,
+            "isFeatured": true,
+            "tier": 1,
+            "source": "ToeAndHeel Database"
+        },
+        {
+            "id": 8050,
+            "title": "Tayfirth February Competition",
+            "description": null,
+            "venueName": "Blyth Hall",
+            "startDate": "2027-02-14",
+            "endDate": null,
+            "startTime": null,
+            "endTime": null,
+            "location": {
+                "fullLocation": "Blyth Hall, Newport on Tay",
+                "venue": "Blyth Hall",
+                "address": "Scott St",
+                "city": "Newport on Tay",
+                "stateProvince": null,
+                "postalCode": "DD5 4DQ",
+                "country": "United Kingdom",
+                "coordinates": {
+                    "latitude": 56.439621,
+                    "longitude": -2.94094
+                }
+            },
+            "organiser": {
+                "name": "donna mitchelson",
+                "email": "donnammitchelson@yahoo.co.uk",
+                "phone": "07840733528"
+            },
+            "urls": {
+                "website": "https://www.toeandheel.com",
+                "registration": "https://www.toeandheel.com/enter_online/2027_tayfirth_february.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8050.pdf"
+            },
+            "eventType": "competition",
+            "isOnline": false,
+            "isFeatured": true,
+            "tier": 1,
+            "source": "ToeAndHeel Database"
+        },
+        {
+            "id": 8051,
+            "title": "Tayfirth March Competition",
+            "description": null,
+            "venueName": "Blyth Hall",
+            "startDate": "2027-04-03",
+            "endDate": null,
+            "startTime": null,
+            "endTime": null,
+            "location": {
+                "fullLocation": "Blyth Hall, Newport on Tay",
+                "venue": "Blyth Hall",
+                "address": "Scott St",
+                "city": "Newport on Tay",
+                "stateProvince": null,
+                "postalCode": "DD5 4DQ",
+                "country": "United Kingdom",
+                "coordinates": {
+                    "latitude": 56.439621,
+                    "longitude": -2.94094
+                }
+            },
+            "organiser": {
+                "name": "donna mitchelson",
+                "email": "donnammitchelson@yahoo.co.uk",
+                "phone": "07840733528"
+            },
+            "urls": {
+                "website": "https://www.toeandheel.com",
+                "registration": "https://www.toeandheel.com/enter_online/2027_tayfirth_march.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8051.pdf"
+            },
+            "eventType": "competition",
+            "isOnline": false,
+            "isFeatured": true,
+            "tier": 1,
+            "source": "ToeAndHeel Database"
+        },
+        {
+            "id": 8052,
+            "title": "Logan Mitchelson Memorial Competition",
+            "description": null,
+            "venueName": "Blyth Hall",
+            "startDate": "2027-05-23",
+            "endDate": null,
+            "startTime": null,
+            "endTime": null,
+            "location": {
+                "fullLocation": "Blyth Hall, Newport on Tay",
+                "venue": "Blyth Hall",
+                "address": "Scott St",
+                "city": "Newport on Tay",
+                "stateProvince": null,
+                "postalCode": "DD5 4DQ",
+                "country": "United Kingdom",
+                "coordinates": {
+                    "latitude": 56.439621,
+                    "longitude": -2.94094
+                }
+            },
+            "organiser": {
+                "name": "donna mitchelson",
+                "email": "donnammitchelson@yahoo.co.uk",
+                "phone": "07840733528"
+            },
+            "urls": {
+                "website": "https://www.toeandheel.com",
+                "registration": "https://www.toeandheel.com/enter_online/2027_tayfirth_logan.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8052.pdf"
+            },
+            "eventType": "competition",
+            "isOnline": false,
+            "isFeatured": true,
+            "tier": 1,
+            "source": "ToeAndHeel Database"
+        },
+        {
+            "id": 8053,
+            "title": "Tayfirth October Competition",
+            "description": null,
+            "venueName": "Blyth Hall",
+            "startDate": "2027-10-24",
+            "endDate": null,
+            "startTime": null,
+            "endTime": null,
+            "location": {
+                "fullLocation": "Blyth Hall, Newport on Tay",
+                "venue": "Blyth Hall",
+                "address": "Scott St",
+                "city": "Newport on Tay",
+                "stateProvince": null,
+                "postalCode": "DD5 4DQ",
+                "country": "United Kingdom",
+                "coordinates": {
+                    "latitude": 56.439621,
+                    "longitude": -2.94094
+                }
+            },
+            "organiser": {
+                "name": "donna mitchelson",
+                "email": "donnammitchelson@yahoo.co.uk",
+                "phone": "07840733528"
+            },
+            "urls": {
+                "website": "https://www.toeandheel.com",
+                "registration": "https://www.toeandheel.com/enter_online/2027_tayfirth_october.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8053.pdf"
+            },
+            "eventType": "competition",
+            "isOnline": false,
+            "isFeatured": true,
+            "tier": 1,
+            "source": "ToeAndHeel Database"
+        },
+        {
+            "id": 8054,
+            "title": "Tayfirth November Competition",
+            "description": null,
+            "venueName": "Blyth Hall",
+            "startDate": "2027-11-20",
+            "endDate": null,
+            "startTime": null,
+            "endTime": null,
+            "location": {
+                "fullLocation": "Blyth Hall, Newport on Tay",
+                "venue": "Blyth Hall",
+                "address": "Scott St",
+                "city": "Newport on Tay",
+                "stateProvince": null,
+                "postalCode": "DD5 4DQ",
+                "country": "United Kingdom",
+                "coordinates": {
+                    "latitude": 56.439621,
+                    "longitude": -2.94094
+                }
+            },
+            "organiser": {
+                "name": "donna mitchelson",
+                "email": "donnammitchelson@yahoo.co.uk",
+                "phone": "07840733528"
+            },
+            "urls": {
+                "website": "https://www.toeandheel.com",
+                "registration": "https://www.toeandheel.com/enter_online/2027_tayfirth_november.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8054.pdf"
             },
             "eventType": "competition",
             "isOnline": false,
