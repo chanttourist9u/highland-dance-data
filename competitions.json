@@ -1,6 +1,6 @@
 {
     "version": "1.0",
-    "generatedAt": "2026-12-04T07:00:02+00:00",
+    "generatedAt": "2026-12-04T08:00:02+00:00",
     "source": "ToeAndHeel Database",
     "count": 44,
     "competitions": [
@@ -499,44 +499,6 @@
             "source": "ToeAndHeel Database"
         },
         {
-            "id": 8058,
-            "title": "Westpark April Highland Dancing Competition",
-            "description": null,
-            "venueName": "Boness Academy",
-            "startDate": "2026-04-25",
-            "endDate": null,
-            "startTime": null,
-            "endTime": null,
-            "location": {
-                "fullLocation": "Boness Academy, Boness",
-                "venue": "Boness Academy",
-                "address": "Gauze Road",
-                "city": "Boness",
-                "stateProvince": null,
-                "postalCode": "EH51 9AS",
-                "country": "United Kingdom",
-                "coordinates": {
-                    "latitude": 56.009892,
-                    "longitude": -3.59821
-                }
-            },
-            "organiser": {
-                "name": "Claire Hammel",
-                "email": "westparkmonthly@hotmail.co.uk",
-                "phone": null
-            },
-            "urls": {
-                "website": "https://www.toeandheel.com",
-                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_april.php",
-                "entryForm": "https://www.toeandheel.com/entry_forms/8058.pdf"
-            },
-            "eventType": "competition",
-            "isOnline": false,
-            "isFeatured": true,
-            "tier": 1,
-            "source": "ToeAndHeel Database"
-        },
-        {
             "id": 8035,
             "title": "Tayside Highland Dancing Association Monikie",
             "description": null,
@@ -605,6 +567,44 @@
                 "website": "https://www.toeandheel.com",
                 "registration": "https://www.toeandheel.com/enter_online/2026_tayfirth_logan.php",
                 "entryForm": "https://www.toeandheel.com/entry_forms/8021.pdf"
+            },
+            "eventType": "competition",
+            "isOnline": false,
+            "isFeatured": true,
+            "tier": 1,
+            "source": "ToeAndHeel Database"
+        },
+        {
+            "id": 8052,
+            "title": "Logan Mitchelson Memorial Competition",
+            "description": null,
+            "venueName": "Blyth Hall",
+            "startDate": "2026-05-23",
+            "endDate": null,
+            "startTime": null,
+            "endTime": null,
+            "location": {
+                "fullLocation": "Blyth Hall, Newport on Tay",
+                "venue": "Blyth Hall",
+                "address": "Scott St",
+                "city": "Newport on Tay",
+                "stateProvince": null,
+                "postalCode": "DD5 4DQ",
+                "country": "United Kingdom",
+                "coordinates": {
+                    "latitude": 56.439621,
+                    "longitude": -2.94094
+                }
+            },
+            "organiser": {
+                "name": "donna mitchelson",
+                "email": "donnammitchelson@yahoo.co.uk",
+                "phone": "07840733528"
+            },
+            "urls": {
+                "website": "https://www.toeandheel.com",
+                "registration": "https://www.toeandheel.com/enter_online/2027_tayfirth_logan.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8052.pdf"
             },
             "eventType": "competition",
             "isOnline": false,
@@ -1069,44 +1069,6 @@
             "source": "ToeAndHeel Database"
         },
         {
-            "id": 8060,
-            "title": "Westpark September Highland Dancing Competition",
-            "description": null,
-            "venueName": "Boness Academy",
-            "startDate": "2026-09-26",
-            "endDate": null,
-            "startTime": null,
-            "endTime": null,
-            "location": {
-                "fullLocation": "Boness Academy, Boness",
-                "venue": "Boness Academy",
-                "address": "Gauze Road",
-                "city": "Boness",
-                "stateProvince": null,
-                "postalCode": "EH51 9AS",
-                "country": "United Kingdom",
-                "coordinates": {
-                    "latitude": 56.009892,
-                    "longitude": -3.59821
-                }
-            },
-            "organiser": {
-                "name": "Claire Hammel",
-                "email": "westparkmonthly@hotmail.co.uk",
-                "phone": null
-            },
-            "urls": {
-                "website": "https://www.toeandheel.com",
-                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_sep.php",
-                "entryForm": "https://www.toeandheel.com/entry_forms/8060.pdf"
-            },
-            "eventType": "competition",
-            "isOnline": false,
-            "isFeatured": true,
-            "tier": 1,
-            "source": "ToeAndHeel Database"
-        },
-        {
             "id": 8044,
             "title": "Granite City Championship",
             "description": null,
@@ -1221,6 +1183,44 @@
             "source": "ToeAndHeel Database"
         },
         {
+            "id": 8053,
+            "title": "Tayfirth October Competition",
+            "description": null,
+            "venueName": "Blyth Hall",
+            "startDate": "2026-10-24",
+            "endDate": null,
+            "startTime": null,
+            "endTime": null,
+            "location": {
+                "fullLocation": "Blyth Hall, Newport on Tay",
+                "venue": "Blyth Hall",
+                "address": "Scott St",
+                "city": "Newport on Tay",
+                "stateProvince": null,
+                "postalCode": "DD5 4DQ",
+                "country": "United Kingdom",
+                "coordinates": {
+                    "latitude": 56.439621,
+                    "longitude": -2.94094
+                }
+            },
+            "organiser": {
+                "name": "donna mitchelson",
+                "email": "donnammitchelson@yahoo.co.uk",
+                "phone": "07840733528"
+            },
+            "urls": {
+                "website": "https://www.toeandheel.com",
+                "registration": "https://www.toeandheel.com/enter_online/2027_tayfirth_october.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8053.pdf"
+            },
+            "eventType": "competition",
+            "isOnline": false,
+            "isFeatured": true,
+            "tier": 1,
+            "source": "ToeAndHeel Database"
+        },
+        {
             "id": 8031,
             "title": "Westpark October Highland Dancing Competition",
             "description": null,
@@ -1259,36 +1259,36 @@
             "source": "ToeAndHeel Database"
         },
         {
-            "id": 8061,
-            "title": "Westpark October Highland Dancing Competition",
+            "id": 8054,
+            "title": "Tayfirth November Competition",
             "description": null,
-            "venueName": "Boness Academy",
-            "startDate": "2026-10-31",
+            "venueName": "Blyth Hall",
+            "startDate": "2026-11-20",
             "endDate": null,
             "startTime": null,
             "endTime": null,
             "location": {
-                "fullLocation": "Boness Academy, Boness",
-                "venue": "Boness Academy",
-                "address": "Gauze Road",
-                "city": "Boness",
+                "fullLocation": "Blyth Hall, Newport on Tay",
+                "venue": "Blyth Hall",
+                "address": "Scott St",
+                "city": "Newport on Tay",
                 "stateProvince": null,
-                "postalCode": "EH51 9AS",
+                "postalCode": "DD5 4DQ",
                 "country": "United Kingdom",
                 "coordinates": {
-                    "latitude": 56.009892,
-                    "longitude": -3.59821
+                    "latitude": 56.439621,
+                    "longitude": -2.94094
                 }
             },
             "organiser": {
-                "name": "Claire Hammel",
-                "email": "westparkmonthly@hotmail.co.uk",
-                "phone": null
+                "name": "donna mitchelson",
+                "email": "donnammitchelson@yahoo.co.uk",
+                "phone": "07840733528"
             },
             "urls": {
                 "website": "https://www.toeandheel.com",
-                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_oct.php",
-                "entryForm": "https://www.toeandheel.com/entry_forms/8061.pdf"
+                "registration": "https://www.toeandheel.com/enter_online/2027_tayfirth_november.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8054.pdf"
             },
             "eventType": "competition",
             "isOnline": false,
@@ -1365,44 +1365,6 @@
                 "website": "https://www.toeandheel.com",
                 "registration": "https://www.toeandheel.com/enter_online/2026_westpark_nov.php",
                 "entryForm": "https://www.toeandheel.com/entry_forms/8032.pdf"
-            },
-            "eventType": "competition",
-            "isOnline": false,
-            "isFeatured": true,
-            "tier": 1,
-            "source": "ToeAndHeel Database"
-        },
-        {
-            "id": 8062,
-            "title": "Westpark November Highland Dancing Competition",
-            "description": null,
-            "venueName": "Boness Academy",
-            "startDate": "2026-11-28",
-            "endDate": null,
-            "startTime": null,
-            "endTime": null,
-            "location": {
-                "fullLocation": "Boness Academy, Boness",
-                "venue": "Boness Academy",
-                "address": "Gauze Road",
-                "city": "Boness",
-                "stateProvince": null,
-                "postalCode": "EH51 9AS",
-                "country": "United Kingdom",
-                "coordinates": {
-                    "latitude": 56.009892,
-                    "longitude": -3.59821
-                }
-            },
-            "organiser": {
-                "name": "Claire Hammel",
-                "email": "westparkmonthly@hotmail.co.uk",
-                "phone": null
-            },
-            "urls": {
-                "website": "https://www.toeandheel.com",
-                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_nov.php",
-                "entryForm": "https://www.toeandheel.com/entry_forms/8062.pdf"
             },
             "eventType": "competition",
             "isOnline": false,
@@ -1525,36 +1487,36 @@
             "source": "ToeAndHeel Database"
         },
         {
-            "id": 8052,
-            "title": "Logan Mitchelson Memorial Competition",
+            "id": 8058,
+            "title": "Westpark April Highland Dancing Competition",
             "description": null,
-            "venueName": "Blyth Hall",
-            "startDate": "2027-05-23",
+            "venueName": "Boness Academy",
+            "startDate": "2027-04-24",
             "endDate": null,
             "startTime": null,
             "endTime": null,
             "location": {
-                "fullLocation": "Blyth Hall, Newport on Tay",
-                "venue": "Blyth Hall",
-                "address": "Scott St",
-                "city": "Newport on Tay",
+                "fullLocation": "Boness Academy, Boness",
+                "venue": "Boness Academy",
+                "address": "Gauze Road",
+                "city": "Boness",
                 "stateProvince": null,
-                "postalCode": "DD5 4DQ",
+                "postalCode": "EH51 9AS",
                 "country": "United Kingdom",
                 "coordinates": {
-                    "latitude": 56.439621,
-                    "longitude": -2.94094
+                    "latitude": 56.009892,
+                    "longitude": -3.59821
                 }
             },
             "organiser": {
-                "name": "donna mitchelson",
-                "email": "donnammitchelson@yahoo.co.uk",
-                "phone": "07840733528"
+                "name": "Claire Hammel",
+                "email": "westparkmonthly@hotmail.co.uk",
+                "phone": null
             },
             "urls": {
                 "website": "https://www.toeandheel.com",
-                "registration": "https://www.toeandheel.com/enter_online/2027_tayfirth_logan.php",
-                "entryForm": "https://www.toeandheel.com/entry_forms/8052.pdf"
+                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_april.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8058.pdf"
             },
             "eventType": "competition",
             "isOnline": false,
@@ -1563,36 +1525,36 @@
             "source": "ToeAndHeel Database"
         },
         {
-            "id": 8053,
-            "title": "Tayfirth October Competition",
+            "id": 8060,
+            "title": "Westpark September Highland Dancing Competition",
             "description": null,
-            "venueName": "Blyth Hall",
-            "startDate": "2027-10-24",
+            "venueName": "Boness Academy",
+            "startDate": "2027-09-25",
             "endDate": null,
             "startTime": null,
             "endTime": null,
             "location": {
-                "fullLocation": "Blyth Hall, Newport on Tay",
-                "venue": "Blyth Hall",
-                "address": "Scott St",
-                "city": "Newport on Tay",
+                "fullLocation": "Boness Academy, Boness",
+                "venue": "Boness Academy",
+                "address": "Gauze Road",
+                "city": "Boness",
                 "stateProvince": null,
-                "postalCode": "DD5 4DQ",
+                "postalCode": "EH51 9AS",
                 "country": "United Kingdom",
                 "coordinates": {
-                    "latitude": 56.439621,
-                    "longitude": -2.94094
+                    "latitude": 56.009892,
+                    "longitude": -3.59821
                 }
             },
             "organiser": {
-                "name": "donna mitchelson",
-                "email": "donnammitchelson@yahoo.co.uk",
-                "phone": "07840733528"
+                "name": "Claire Hammel",
+                "email": "westparkmonthly@hotmail.co.uk",
+                "phone": null
             },
             "urls": {
                 "website": "https://www.toeandheel.com",
-                "registration": "https://www.toeandheel.com/enter_online/2027_tayfirth_october.php",
-                "entryForm": "https://www.toeandheel.com/entry_forms/8053.pdf"
+                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_sep.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8060.pdf"
             },
             "eventType": "competition",
             "isOnline": false,
@@ -1601,36 +1563,74 @@
             "source": "ToeAndHeel Database"
         },
         {
-            "id": 8054,
-            "title": "Tayfirth November Competition",
+            "id": 8061,
+            "title": "Westpark October Highland Dancing Competition",
             "description": null,
-            "venueName": "Blyth Hall",
-            "startDate": "2027-11-20",
+            "venueName": "Boness Academy",
+            "startDate": "2027-10-30",
             "endDate": null,
             "startTime": null,
             "endTime": null,
             "location": {
-                "fullLocation": "Blyth Hall, Newport on Tay",
-                "venue": "Blyth Hall",
-                "address": "Scott St",
-                "city": "Newport on Tay",
+                "fullLocation": "Boness Academy, Boness",
+                "venue": "Boness Academy",
+                "address": "Gauze Road",
+                "city": "Boness",
                 "stateProvince": null,
-                "postalCode": "DD5 4DQ",
+                "postalCode": "EH51 9AS",
                 "country": "United Kingdom",
                 "coordinates": {
-                    "latitude": 56.439621,
-                    "longitude": -2.94094
+                    "latitude": 56.009892,
+                    "longitude": -3.59821
                 }
             },
             "organiser": {
-                "name": "donna mitchelson",
-                "email": "donnammitchelson@yahoo.co.uk",
-                "phone": "07840733528"
+                "name": "Claire Hammel",
+                "email": "westparkmonthly@hotmail.co.uk",
+                "phone": null
             },
             "urls": {
                 "website": "https://www.toeandheel.com",
-                "registration": "https://www.toeandheel.com/enter_online/2027_tayfirth_november.php",
-                "entryForm": "https://www.toeandheel.com/entry_forms/8054.pdf"
+                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_oct.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8061.pdf"
+            },
+            "eventType": "competition",
+            "isOnline": false,
+            "isFeatured": true,
+            "tier": 1,
+            "source": "ToeAndHeel Database"
+        },
+        {
+            "id": 8062,
+            "title": "Westpark November Highland Dancing Competition",
+            "description": null,
+            "venueName": "Boness Academy",
+            "startDate": "2027-11-27",
+            "endDate": null,
+            "startTime": null,
+            "endTime": null,
+            "location": {
+                "fullLocation": "Boness Academy, Boness",
+                "venue": "Boness Academy",
+                "address": "Gauze Road",
+                "city": "Boness",
+                "stateProvince": null,
+                "postalCode": "EH51 9AS",
+                "country": "United Kingdom",
+                "coordinates": {
+                    "latitude": 56.009892,
+                    "longitude": -3.59821
+                }
+            },
+            "organiser": {
+                "name": "Claire Hammel",
+                "email": "westparkmonthly@hotmail.co.uk",
+                "phone": null
+            },
+            "urls": {
+                "website": "https://www.toeandheel.com",
+                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_nov.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8062.pdf"
             },
             "eventType": "competition",
             "isOnline": false,
