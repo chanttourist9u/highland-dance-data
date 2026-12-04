@@ -1,6 +1,6 @@
 {
     "version": "1.0",
-    "generatedAt": "2026-12-04T08:00:02+00:00",
+    "generatedAt": "2026-12-04T09:00:02+00:00",
     "source": "ToeAndHeel Database",
     "count": 44,
     "competitions": [
@@ -35,44 +35,6 @@
                 "website": "https://www.toeandheel.com",
                 "registration": "https://www.toeandheel.com/enter_online/2026_westpark_jan.php",
                 "entryForm": "https://www.toeandheel.com/entry_forms/8025.pdf"
-            },
-            "eventType": "competition",
-            "isOnline": false,
-            "isFeatured": true,
-            "tier": 1,
-            "source": "ToeAndHeel Database"
-        },
-        {
-            "id": 8055,
-            "title": "Westpark January Highland Dancing Competition",
-            "description": null,
-            "venueName": "Boness Academy",
-            "startDate": "2026-01-31",
-            "endDate": null,
-            "startTime": null,
-            "endTime": null,
-            "location": {
-                "fullLocation": "Boness Academy, Boness",
-                "venue": "Boness Academy",
-                "address": "Gauze Road",
-                "city": "Boness",
-                "stateProvince": null,
-                "postalCode": "EH51 9AS",
-                "country": "United Kingdom",
-                "coordinates": {
-                    "latitude": 56.009892,
-                    "longitude": -3.59821
-                }
-            },
-            "organiser": {
-                "name": "Claire Hammel",
-                "email": "westparkmonthly@hotmail.co.uk",
-                "phone": null
-            },
-            "urls": {
-                "website": "https://www.toeandheel.com",
-                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_jan.php",
-                "entryForm": "https://www.toeandheel.com/entry_forms/8055.pdf"
             },
             "eventType": "competition",
             "isOnline": false,
@@ -187,44 +149,6 @@
                 "website": "https://www.toeandheel.com",
                 "registration": "https://www.toeandheel.com/enter_online/2026_westpark_feb.php",
                 "entryForm": "https://www.toeandheel.com/entry_forms/8026.pdf"
-            },
-            "eventType": "competition",
-            "isOnline": false,
-            "isFeatured": true,
-            "tier": 1,
-            "source": "ToeAndHeel Database"
-        },
-        {
-            "id": 8056,
-            "title": "Westpark Febauray Highland Dancing Competition",
-            "description": null,
-            "venueName": "Boness Academy",
-            "startDate": "2026-02-28",
-            "endDate": null,
-            "startTime": null,
-            "endTime": null,
-            "location": {
-                "fullLocation": "Boness Academy, Boness",
-                "venue": "Boness Academy",
-                "address": "Gauze Road",
-                "city": "Boness",
-                "stateProvince": null,
-                "postalCode": "EH51 9AS",
-                "country": "United Kingdom",
-                "coordinates": {
-                    "latitude": 56.009892,
-                    "longitude": -3.59821
-                }
-            },
-            "organiser": {
-                "name": "Claire Hammel",
-                "email": "westparkmonthly@hotmail.co.uk",
-                "phone": null
-            },
-            "urls": {
-                "website": "https://www.toeandheel.com",
-                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_feb.php",
-                "entryForm": "https://www.toeandheel.com/entry_forms/8056.pdf"
             },
             "eventType": "competition",
             "isOnline": false,
@@ -643,44 +567,6 @@
                 "website": "https://www.toeandheel.com",
                 "registration": "https://www.toeandheel.com/enter_online/2026_westpark_may.php",
                 "entryForm": "https://www.toeandheel.com/entry_forms/8029.pdf"
-            },
-            "eventType": "competition",
-            "isOnline": false,
-            "isFeatured": true,
-            "tier": 1,
-            "source": "ToeAndHeel Database"
-        },
-        {
-            "id": 8059,
-            "title": "Westpark May Highland Dancing Competition",
-            "description": null,
-            "venueName": "Boness Academy",
-            "startDate": "2026-05-30",
-            "endDate": null,
-            "startTime": null,
-            "endTime": null,
-            "location": {
-                "fullLocation": "Boness Academy, Boness",
-                "venue": "Boness Academy",
-                "address": "Gauze Road",
-                "city": "Boness",
-                "stateProvince": null,
-                "postalCode": "EH51 9AS",
-                "country": "United Kingdom",
-                "coordinates": {
-                    "latitude": 56.009892,
-                    "longitude": -3.59821
-                }
-            },
-            "organiser": {
-                "name": "Claire Hammel",
-                "email": "westparkmonthly@hotmail.co.uk",
-                "phone": null
-            },
-            "urls": {
-                "website": "https://www.toeandheel.com",
-                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_may.php",
-                "entryForm": "https://www.toeandheel.com/entry_forms/8059.pdf"
             },
             "eventType": "competition",
             "isOnline": false,
@@ -1411,6 +1297,44 @@
             "source": "ToeAndHeel Database"
         },
         {
+            "id": 8055,
+            "title": "Westpark January Highland Dancing Competition",
+            "description": null,
+            "venueName": "Boness Academy",
+            "startDate": "2027-01-30",
+            "endDate": null,
+            "startTime": null,
+            "endTime": null,
+            "location": {
+                "fullLocation": "Boness Academy, Boness",
+                "venue": "Boness Academy",
+                "address": "Gauze Road",
+                "city": "Boness",
+                "stateProvince": null,
+                "postalCode": "EH51 9AS",
+                "country": "United Kingdom",
+                "coordinates": {
+                    "latitude": 56.009892,
+                    "longitude": -3.59821
+                }
+            },
+            "organiser": {
+                "name": "Claire Hammel",
+                "email": "westparkmonthly@hotmail.co.uk",
+                "phone": null
+            },
+            "urls": {
+                "website": "https://www.toeandheel.com",
+                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_january.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8055.pdf"
+            },
+            "eventType": "competition",
+            "isOnline": false,
+            "isFeatured": true,
+            "tier": 1,
+            "source": "ToeAndHeel Database"
+        },
+        {
             "id": 8050,
             "title": "Tayfirth February Competition",
             "description": null,
@@ -1441,6 +1365,44 @@
                 "website": "https://www.toeandheel.com",
                 "registration": "https://www.toeandheel.com/enter_online/2027_tayfirth_february.php",
                 "entryForm": "https://www.toeandheel.com/entry_forms/8050.pdf"
+            },
+            "eventType": "competition",
+            "isOnline": false,
+            "isFeatured": true,
+            "tier": 1,
+            "source": "ToeAndHeel Database"
+        },
+        {
+            "id": 8056,
+            "title": "Westpark Febauray Highland Dancing Competition",
+            "description": null,
+            "venueName": "Boness Academy",
+            "startDate": "2027-02-27",
+            "endDate": null,
+            "startTime": null,
+            "endTime": null,
+            "location": {
+                "fullLocation": "Boness Academy, Boness",
+                "venue": "Boness Academy",
+                "address": "Gauze Road",
+                "city": "Boness",
+                "stateProvince": null,
+                "postalCode": "EH51 9AS",
+                "country": "United Kingdom",
+                "coordinates": {
+                    "latitude": 56.009892,
+                    "longitude": -3.59821
+                }
+            },
+            "organiser": {
+                "name": "Claire Hammel",
+                "email": "westparkmonthly@hotmail.co.uk",
+                "phone": null
+            },
+            "urls": {
+                "website": "https://www.toeandheel.com",
+                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_february.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8056.pdf"
             },
             "eventType": "competition",
             "isOnline": false,
@@ -1525,6 +1487,44 @@
             "source": "ToeAndHeel Database"
         },
         {
+            "id": 8059,
+            "title": "Westpark May Highland Dancing Competition",
+            "description": null,
+            "venueName": "Boness Academy",
+            "startDate": "2027-05-29",
+            "endDate": null,
+            "startTime": null,
+            "endTime": null,
+            "location": {
+                "fullLocation": "Boness Academy, Boness",
+                "venue": "Boness Academy",
+                "address": "Gauze Road",
+                "city": "Boness",
+                "stateProvince": null,
+                "postalCode": "EH51 9AS",
+                "country": "United Kingdom",
+                "coordinates": {
+                    "latitude": 56.009892,
+                    "longitude": -3.59821
+                }
+            },
+            "organiser": {
+                "name": "Claire Hammel",
+                "email": "westparkmonthly@hotmail.co.uk",
+                "phone": null
+            },
+            "urls": {
+                "website": "https://www.toeandheel.com",
+                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_may.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8059.pdf"
+            },
+            "eventType": "competition",
+            "isOnline": false,
+            "isFeatured": true,
+            "tier": 1,
+            "source": "ToeAndHeel Database"
+        },
+        {
             "id": 8060,
             "title": "Westpark September Highland Dancing Competition",
             "description": null,
@@ -1553,7 +1553,7 @@
             },
             "urls": {
                 "website": "https://www.toeandheel.com",
-                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_sep.php",
+                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_september.php",
                 "entryForm": "https://www.toeandheel.com/entry_forms/8060.pdf"
             },
             "eventType": "competition",
@@ -1591,7 +1591,7 @@
             },
             "urls": {
                 "website": "https://www.toeandheel.com",
-                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_oct.php",
+                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_october.php",
                 "entryForm": "https://www.toeandheel.com/entry_forms/8061.pdf"
             },
             "eventType": "competition",
@@ -1629,7 +1629,7 @@
             },
             "urls": {
                 "website": "https://www.toeandheel.com",
-                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_nov.php",
+                "registration": "https://www.toeandheel.com/enter_online/2027_westpark_november.php",
                 "entryForm": "https://www.toeandheel.com/entry_forms/8062.pdf"
             },
             "eventType": "competition",
