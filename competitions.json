@@ -1,8 +1,8 @@
 {
     "version": "1.0",
-    "generatedAt": "2026-12-14T18:00:05+00:00",
+    "generatedAt": "2026-12-14T19:00:03+00:00",
     "source": "ToeAndHeel Database",
-    "count": 45,
+    "count": 50,
     "competitions": [
         {
             "id": 8025,
@@ -1449,6 +1449,44 @@
             "source": "ToeAndHeel Database"
         },
         {
+            "id": 8064,
+            "title": "Tayside Highland Dancing Association Monikie",
+            "description": null,
+            "venueName": "Monikie Memorial Hall",
+            "startDate": "2027-03-13",
+            "endDate": null,
+            "startTime": null,
+            "endTime": null,
+            "location": {
+                "fullLocation": "Monikie Memorial Hall, Monikie",
+                "venue": "Monikie Memorial Hall",
+                "address": null,
+                "city": "Monikie",
+                "stateProvince": null,
+                "postalCode": "DD5 3QA",
+                "country": "United Kingdom",
+                "coordinates": {
+                    "latitude": 56.528423,
+                    "longitude": -2.809613
+                }
+            },
+            "organiser": {
+                "name": "Deryck Mitchelson",
+                "email": "thdaentries@gmail.com",
+                "phone": null
+            },
+            "urls": {
+                "website": "https://www.toeandheel.com",
+                "registration": "https://www.toeandheel.com/enter_online/2027_monikie_mar.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8064.pdf"
+            },
+            "eventType": "competition",
+            "isOnline": false,
+            "isFeatured": true,
+            "tier": 1,
+            "source": "ToeAndHeel Database"
+        },
+        {
             "id": 8051,
             "title": "Tayfirth March Competition",
             "description": null,
@@ -1525,6 +1563,44 @@
             "source": "ToeAndHeel Database"
         },
         {
+            "id": 8065,
+            "title": "Tayside Highland Dancing Association Monikie",
+            "description": null,
+            "venueName": "Monikie Memorial Hall",
+            "startDate": "2027-05-15",
+            "endDate": null,
+            "startTime": null,
+            "endTime": null,
+            "location": {
+                "fullLocation": "Monikie Memorial Hall, Monikie",
+                "venue": "Monikie Memorial Hall",
+                "address": null,
+                "city": "Monikie",
+                "stateProvince": null,
+                "postalCode": "DD5 3QA",
+                "country": "United Kingdom",
+                "coordinates": {
+                    "latitude": 56.528423,
+                    "longitude": -2.809613
+                }
+            },
+            "organiser": {
+                "name": "Deryck Mitchelson",
+                "email": "thdaentries@gmail.com",
+                "phone": null
+            },
+            "urls": {
+                "website": "https://www.toeandheel.com",
+                "registration": "https://www.toeandheel.com/enter_online/2027_monikie_mar.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8065.pdf"
+            },
+            "eventType": "competition",
+            "isOnline": false,
+            "isFeatured": true,
+            "tier": 1,
+            "source": "ToeAndHeel Database"
+        },
+        {
             "id": 8059,
             "title": "Westpark May Highland Dancing Competition",
             "description": null,
@@ -1563,6 +1639,44 @@
             "source": "ToeAndHeel Database"
         },
         {
+            "id": 8066,
+            "title": "Tayside Highland Dancing Association Monikie",
+            "description": null,
+            "venueName": "Monikie Memorial Hall",
+            "startDate": "2027-09-12",
+            "endDate": null,
+            "startTime": null,
+            "endTime": null,
+            "location": {
+                "fullLocation": "Monikie Memorial Hall, Monikie",
+                "venue": "Monikie Memorial Hall",
+                "address": null,
+                "city": "Monikie",
+                "stateProvince": null,
+                "postalCode": "DD5 3QA",
+                "country": "United Kingdom",
+                "coordinates": {
+                    "latitude": 56.528423,
+                    "longitude": -2.809613
+                }
+            },
+            "organiser": {
+                "name": "Deryck Mitchelson",
+                "email": "thdaentries@gmail.com",
+                "phone": null
+            },
+            "urls": {
+                "website": "https://www.toeandheel.com",
+                "registration": "https://www.toeandheel.com/enter_online/2027_monikie_sep.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8066.pdf"
+            },
+            "eventType": "competition",
+            "isOnline": false,
+            "isFeatured": true,
+            "tier": 1,
+            "source": "ToeAndHeel Database"
+        },
+        {
             "id": 8060,
             "title": "Westpark September Highland Dancing Competition",
             "description": null,
@@ -1593,6 +1707,44 @@
                 "website": "https://www.toeandheel.com",
                 "registration": "https://www.toeandheel.com/enter_online/2027_westpark_september.php",
                 "entryForm": "https://www.toeandheel.com/entry_forms/8060.pdf"
+            },
+            "eventType": "competition",
+            "isOnline": false,
+            "isFeatured": true,
+            "tier": 1,
+            "source": "ToeAndHeel Database"
+        },
+        {
+            "id": 8067,
+            "title": "Tayside Highland Dancing Association Monikie",
+            "description": null,
+            "venueName": "Monikie Memorial Hall",
+            "startDate": "2027-10-23",
+            "endDate": null,
+            "startTime": null,
+            "endTime": null,
+            "location": {
+                "fullLocation": "Monikie Memorial Hall, Monikie",
+                "venue": "Monikie Memorial Hall",
+                "address": null,
+                "city": "Monikie",
+                "stateProvince": null,
+                "postalCode": "DD5 3QA",
+                "country": "United Kingdom",
+                "coordinates": {
+                    "latitude": 56.528423,
+                    "longitude": -2.809613
+                }
+            },
+            "organiser": {
+                "name": "Deryck Mitchelson",
+                "email": "thdaentries@gmail.com",
+                "phone": null
+            },
+            "urls": {
+                "website": "https://www.toeandheel.com",
+                "registration": "https://www.toeandheel.com/enter_online/2027_monikie_oct.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8067.pdf"
             },
             "eventType": "competition",
             "isOnline": false,
@@ -1669,6 +1821,44 @@
                 "website": "https://www.toeandheel.com",
                 "registration": "https://www.toeandheel.com/enter_online/2027_westpark_november.php",
                 "entryForm": "https://www.toeandheel.com/entry_forms/8062.pdf"
+            },
+            "eventType": "competition",
+            "isOnline": false,
+            "isFeatured": true,
+            "tier": 1,
+            "source": "ToeAndHeel Database"
+        },
+        {
+            "id": 8068,
+            "title": "Tayside Highland Dancing Association Monikie",
+            "description": null,
+            "venueName": "Monikie Memorial Hall",
+            "startDate": "2027-12-11",
+            "endDate": null,
+            "startTime": null,
+            "endTime": null,
+            "location": {
+                "fullLocation": "Monikie Memorial Hall, Monikie",
+                "venue": "Monikie Memorial Hall",
+                "address": null,
+                "city": "Monikie",
+                "stateProvince": null,
+                "postalCode": "DD5 3QA",
+                "country": "United Kingdom",
+                "coordinates": {
+                    "latitude": 56.528423,
+                    "longitude": -2.809613
+                }
+            },
+            "organiser": {
+                "name": "Deryck Mitchelson",
+                "email": "thdaentries@gmail.com",
+                "phone": null
+            },
+            "urls": {
+                "website": "https://www.toeandheel.com",
+                "registration": "https://www.toeandheel.com/enter_online/2027_monikie_oct.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8068.pdf"
             },
             "eventType": "competition",
             "isOnline": false,
