@@ -1,8 +1,8 @@
 {
     "version": "1.0",
-    "generatedAt": "2026-12-14T17:00:04+00:00",
+    "generatedAt": "2026-12-14T18:00:05+00:00",
     "source": "ToeAndHeel Database",
-    "count": 44,
+    "count": 45,
     "competitions": [
         {
             "id": 8025,
@@ -1403,6 +1403,44 @@
                 "website": "https://www.toeandheel.com",
                 "registration": "https://www.toeandheel.com/enter_online/2027_westpark_february.php",
                 "entryForm": "https://www.toeandheel.com/entry_forms/8056.pdf"
+            },
+            "eventType": "competition",
+            "isOnline": false,
+            "isFeatured": true,
+            "tier": 1,
+            "source": "ToeAndHeel Database"
+        },
+        {
+            "id": 8063,
+            "title": "Tayside Highland Dancing Association Monikie",
+            "description": null,
+            "venueName": "Monikie Memorial Hall",
+            "startDate": "2027-02-27",
+            "endDate": null,
+            "startTime": null,
+            "endTime": null,
+            "location": {
+                "fullLocation": "Monikie Memorial Hall, Monikie",
+                "venue": "Monikie Memorial Hall",
+                "address": null,
+                "city": "Monikie",
+                "stateProvince": null,
+                "postalCode": "DD5 3QA",
+                "country": "United Kingdom",
+                "coordinates": {
+                    "latitude": 56.528423,
+                    "longitude": -2.809613
+                }
+            },
+            "organiser": {
+                "name": "Deryck Mitchelson",
+                "email": "thdaentries@gmail.com",
+                "phone": null
+            },
+            "urls": {
+                "website": "https://www.toeandheel.com",
+                "registration": "https://www.toeandheel.com/enter_online/2027_monikie_feb.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8063.pdf"
             },
             "eventType": "competition",
             "isOnline": false,
