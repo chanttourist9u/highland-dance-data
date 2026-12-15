@@ -1,8 +1,8 @@
 {
     "version": "1.0",
-    "generatedAt": "2026-12-15T15:00:06+00:00",
+    "generatedAt": "2026-12-15T16:00:06+00:00",
     "source": "ToeAndHeel Database",
-    "count": 50,
+    "count": 51,
     "competitions": [
         {
             "id": 8025,
@@ -1365,6 +1365,44 @@
                 "website": "https://www.toeandheel.com",
                 "registration": "https://www.toeandheel.com/enter_online/2027_tayfirth_february.php",
                 "entryForm": "https://www.toeandheel.com/entry_forms/8050.pdf"
+            },
+            "eventType": "competition",
+            "isOnline": false,
+            "isFeatured": true,
+            "tier": 1,
+            "source": "ToeAndHeel Database"
+        },
+        {
+            "id": 8069,
+            "title": "Grampian Region Confined Championship, Pre Championship and Competition",
+            "description": null,
+            "venueName": "Bettridge Centre, Newtonhill, AB39 3UL",
+            "startDate": "2027-02-21",
+            "endDate": null,
+            "startTime": null,
+            "endTime": null,
+            "location": {
+                "fullLocation": "Bettridge Centre, Newtonhill, AB39 3UL, Newtonhill",
+                "venue": "Bettridge Centre, Newtonhill, AB39 3UL",
+                "address": null,
+                "city": "Newtonhill",
+                "stateProvince": null,
+                "postalCode": "DD5 3QA",
+                "country": "United Kingdom",
+                "coordinates": {
+                    "latitude": 56.528423,
+                    "longitude": -2.809613
+                }
+            },
+            "organiser": {
+                "name": "Celeste Walker",
+                "email": "kincardinefestivals@gmail.com",
+                "phone": null
+            },
+            "urls": {
+                "website": "https://toeandheel.com",
+                "registration": "https://toeandheel.com/enter_online/2027_grc_mar_entries.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8069.pdf"
             },
             "eventType": "competition",
             "isOnline": false,
