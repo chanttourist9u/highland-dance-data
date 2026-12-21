@@ -1,8 +1,8 @@
 {
     "version": "1.0",
-    "generatedAt": "2026-12-21T10:00:03+00:00",
+    "generatedAt": "2026-12-21T11:00:02+00:00",
     "source": "ToeAndHeel Database",
-    "count": 51,
+    "count": 52,
     "competitions": [
         {
             "id": 8025,
@@ -1403,6 +1403,44 @@
                 "website": "https://toeandheel.com",
                 "registration": "https://toeandheel.com/enter_online/2027_grc_mar_entries.php",
                 "entryForm": "https://www.toeandheel.com/entry_forms/8069.pdf"
+            },
+            "eventType": "competition",
+            "isOnline": false,
+            "isFeatured": true,
+            "tier": 1,
+            "source": "ToeAndHeel Database"
+        },
+        {
+            "id": 8070,
+            "title": "European Championship and Supporting Competitions",
+            "description": null,
+            "venueName": "Dublin Royal Convention Centre",
+            "startDate": "2027-02-21",
+            "endDate": null,
+            "startTime": null,
+            "endTime": null,
+            "location": {
+                "fullLocation": "Dublin Royal Convention Centre, Dublin",
+                "venue": "Dublin Royal Convention Centre",
+                "address": null,
+                "city": "Dublin",
+                "stateProvince": null,
+                "postalCode": "D08 E6PD",
+                "country": "United Kingdom",
+                "coordinates": {
+                    "latitude": 56.528423,
+                    "longitude": -2.809613
+                }
+            },
+            "organiser": {
+                "name": "Deryck Mitchelson",
+                "email": "deryckmitchelson@hotmail.com",
+                "phone": null
+            },
+            "urls": {
+                "website": "https://toeandheel.com",
+                "registration": "https://toeandheel.com/enter_online/2027_european_april.php",
+                "entryForm": "https://www.toeandheel.com/entry_forms/8070.pdf"
             },
             "eventType": "competition",
             "isOnline": false,
